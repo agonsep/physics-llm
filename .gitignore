@@ -1,0 +1,69 @@
+# Model checkpoints (large files)
+*.pt
+*.pth
+
+# Training data (large text files)
+technical_corpus.txt
+arxiv_corpus.txt
+combined_corpus.txt
+ebook-sample.txt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Data directories
+technical_books/
+arxiv_papers/
+openstax_books/
+*.json
+
+# Training outputs
+training_history.png
+*.png
+
+# Temporary
+*.tmp
+*.log
